@@ -18,12 +18,15 @@ Curious about technology and the problems it can solve. I enjoy exploring concep
 ### Selected Work
 
 **[Disaster Relief Resource Allocation System](https://github.com/dishaaaa07/Disaster-Relief-Resource-Allocation-System)**
+
 An academic project focused on managing disaster relief resources and supporting their allocation.
 
 **[Skillpath](https://github.com/dishaaaa07/skillpath)**
+
 A web-based platform for exploring skills and navigating learning roadmaps.
 
 **[DSA Programming Practice](https://github.com/dishaaaa07/DSA-Programming-Practice)**
+
 A collection of Java solutions to programming problems, organised by topic.
 
 ### Connect
