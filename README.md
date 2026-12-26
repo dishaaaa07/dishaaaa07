@@ -6,7 +6,7 @@ Curious about technology and the problems it can solve. I enjoy exploring concep
 
 ### Areas of Interest & Learning
 
-`Java` `C++` `Data Structures & Algorithms` `Web Technologies` `Computer Science`
+`Java` `Data Structures & Algorithms` `Web Technologies` `Computer Science`
 
 ### Currently Working On
 - Strengthening my programming foundations.
