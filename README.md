@@ -1,6 +1,7 @@
 # Hi, I'm Disha 👋
 
 **Computer Science Undergraduate**
+
 Curious about technology and the problems it can solve. I enjoy exploring concepts, experimenting with ideas, and understanding how things work.
 
 ### Areas of Interest & Learning
